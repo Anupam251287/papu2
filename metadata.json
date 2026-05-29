@@ -1,0 +1,6 @@
+{
+  "name": "Jeeva AI Sales Coach",
+  "description": "Real-time AI voice sales coaching system providing objection handling, battlefield guides, live whispering, and call analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
